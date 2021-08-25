@@ -15,6 +15,9 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 4. Workout Feed(2 days)
   - Workout feed will display friends/users workouts in chronological order
 
+5. User stats(1 days)
+  - User stats aggregates user workout data to find valuable statistical information (max, min, average)
+
 
  
 
