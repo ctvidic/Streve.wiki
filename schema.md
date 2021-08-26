@@ -40,4 +40,4 @@
 | date             | datetime  | not null              |
 | distance         | integer   | not null              |
 | created_at       | datetime  | not null              |
-| updated          | datetime  | not null              |
+| updated_at       | datetime  | not null              |
