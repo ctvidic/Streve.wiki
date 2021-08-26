@@ -15,3 +15,17 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## Routes
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* user_id will link to users table
+
+## Workouts
+
