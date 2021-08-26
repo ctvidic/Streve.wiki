@@ -41,3 +41,6 @@
 | distance         | integer   | not null              |
 | created_at       | datetime  | not null              |
 | updated_at       | datetime  | not null              |
+
+* user_id will link to users table
+* route_id will link to routes table
