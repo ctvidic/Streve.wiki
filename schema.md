@@ -29,3 +29,15 @@
 
 ## Workouts
 
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| user_id          | integer   | not null              |
+| route_id         | integer   |                       |
+| workout_type     | string    | not null              |
+| duration         | integer   | not null              |
+| elevation_change | integer   | not null              |
+| date             | datetime  | not null              |
+| distance         | integer   | not null              |
+| created_at       | datetime  | not null              |
+| updated          | datetime  | not null              |
