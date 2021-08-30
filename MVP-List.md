@@ -38,13 +38,14 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 
 
 
-#BONUS
-## 6. Add friends(1 day)
+# BONUS
+
+## Add friends(1 day)
 
   **Users will be allowed to**
   - Add friend to their network
 
-## 7. Likes(1 day)
+## Likes(1 day)
 
   **Users will be allowed to**
   - Like their friends workouts
