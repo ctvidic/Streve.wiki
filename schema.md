@@ -33,7 +33,7 @@
 |------------------|-----------|-----------------------|
 | id               | integer   | not null, primary key |
 | user_id          | integer   | not null              |
-| route_id         | integer   |                       |
+| route_id         | integer   | not null              |
 | workout_type     | string    | not null              |
 | duration         | integer   | not null              |
 | elevation_change | integer   | not null              |
