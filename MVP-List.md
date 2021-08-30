@@ -31,6 +31,14 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
    **Users will be allowed to**
   - Aggregate user workout data to find valuable statistical information (max, min, average)
 
+## 6. Creating Routes(2 days)
+
+  **Users will be allowed to**
+  - Add route to network
+
+
+
+BONUS
 ## 6. Add friends(1 day)
 
   **Users will be allowed to**
