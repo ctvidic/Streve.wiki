@@ -1,6 +1,6 @@
 # Sample State
 
-{
+ {
 
     entities:
 	        {
@@ -76,5 +76,5 @@
         routeForm: ["Title cannot be blank", "Need location data"]
     }
 
-}
+ }
 	 
