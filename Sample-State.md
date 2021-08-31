@@ -53,8 +53,8 @@
 	            1: {
 	                id: 1,
 	                user_id: 2,
-		            location_data: [[40.7812, -73.9665][40.7812,-74.9665]...],
-		            title: 'Run around park'
+		        location_data: [[40.7812, -73.9665][40.7812,-74.9665]...],
+		         title: 'Run around park'
 	            }
 	            2: {
 	                id: 2,
