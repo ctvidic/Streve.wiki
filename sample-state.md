@@ -1,7 +1,9 @@
 
 {
     entities: {
+
         users: {
+
             1: {
                 id: 1
                 username: chrisvidic
@@ -13,7 +15,9 @@
                 email: chrissecondemail@gmail.com
             }
         }
+
         workouts: {
+
             1: {
                 id: 1,
                 user_id: 1,
