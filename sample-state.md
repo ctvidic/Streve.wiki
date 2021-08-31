@@ -12,7 +12,6 @@
                 email: chrissecondemail@gmail.com
             }
         }
-
         workouts: {
             1: {
                 id: 1,
