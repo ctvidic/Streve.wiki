@@ -75,5 +75,5 @@
         workoutForm: ["Description cannot be blank", "Title cannot be blank", "Workout type cannot be blank", "Route cannot be blank"],
         routeForm: ["Title cannot be blank", "Need location data"]
     }
- }
+    }
 	 
