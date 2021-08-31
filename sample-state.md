@@ -1,4 +1,4 @@
-`
+
 {
     entities: {
         users: {
@@ -78,4 +78,4 @@
          "Rarity cannot be blank", "Types cannot be blank"],
         comment: ["Comment cannot be blank"]
     }
-} `
+} 
