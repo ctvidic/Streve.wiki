@@ -4,7 +4,8 @@ Welcome to the Streve wiki!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
