@@ -5,50 +5,43 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 
 ## 2. Sign In/Sign Up (1 day)
 
-  **Users will be allowed to**
-   - Sign Up
-   - Sign In
+   - Users can sign Up
+   - Users can sign In
+   - Demo users can access same content as logged in users
 
 ## 3. Creating Workouts (2 days)
 
-  **Users will be allowed to**
-  - Users can create a workouts from inputted GPS data
+  - Users can create a workouts from inputted location data
  
 ## 3. Saving Workouts(1.5 day)
 
-  **Users will be allowed to**
-  - Saved workouts will display on users profile page
-  - Saved workouts will have associated map with relevant data (speed, time, etc)
-  - Saved workouts will appear on friends workout feed
+  - Users saved workouts will display on users profile page
+  - Users saved workouts will have associated map with relevant data (speed, time, etc)
+  - Users saved workouts will appear on friends workout feed
 
 ## 4. Workout Feed(2 days)
 
-  **Users will be allowed to**
-  - Display workout feed will show friends/users workouts in chronological order
+  - Display workout feed will show users workouts in chronological order
 
 ## 5. User stats(1 days)
 
-   **Users will be allowed to**
   - Aggregate user workout data to find valuable statistical information (max, min, average)
 
 ## 6. Creating Routes(2 days)
 
-  **Users will be allowed to**
-  - Add route to network
-
+  - Users can add route to network
 
 
 # BONUS
 
 ## Add friends(1 day)
 
-  **Users will be allowed to**
-  - Add friend to their network
+  - Users can add friend to their network
 
 ## Likes(1 day)
 
-  **Users will be allowed to**
-  - Like their friends workouts
+
+  - Users can like their friends workouts
 
 
 
