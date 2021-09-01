@@ -11,6 +11,10 @@
 * `DELETE /` `api/users/:id` Deletes a user
 * `PATCH /` `api/users/:id` Edits a user
 
+## Session
+* `POST /` `api/session` Logs in a user
+* `DELETE /` `api/session` Logs out a user
+
 ## Routes
 
 * `GET /` `api/users/:id/routes` Returns a users routes
