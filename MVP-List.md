@@ -3,11 +3,12 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 
 ## 1. Hosting on Heroku (.5 days)
 
-## 2. Sign In/Sign Up (1 day)
+## 2. Authentication/MVP (1 day)
 
    - Users can sign Up
    - Users can sign In
-   - Demo users can access same content as logged in users
+   - Signed in users can create, update, destroy, and show workouts/routes 
+   - Demo users can access and interact with the same content as signed in users
 
 ## 3. Creating Workouts (2 days)
 
