@@ -31,6 +31,7 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 
   - Users can add route to network
 
+## 7. Production Read Me (.5 day)
 
 # BONUS
 
