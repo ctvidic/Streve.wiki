@@ -1,4 +1,5 @@
 Welcome to the Streve wiki!
+Streve is a clone of the popular fitness social network application called Strava. Streve allows users to record workout activities, share exercise routes, receive workout data, and interact with other users of the site. 
 
 
 # Streve Proposal
