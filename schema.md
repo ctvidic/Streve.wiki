@@ -27,6 +27,7 @@
 | updated_at  | datetime  | not null              |
 
 * user_id will link to users table
+* index on user_id
 
 ## Workouts
 
@@ -45,3 +46,5 @@
 
 * user_id will link to users table
 * route_id will link to routes table
+* index on user_id
+* index on route_id
