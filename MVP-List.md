@@ -5,8 +5,8 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 
 ## 2. Authentication/MVP (1 day)
 
-   - Users can sign Up
-   - Users can sign In
+   - Users can sign up
+   - Users can sign in
    - Signed in users can create, update, destroy, and show workouts/routes 
    - Demo users can access and interact with the same content as signed in users
 
