@@ -12,7 +12,10 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 
 ## 3. Creating Workouts (2 days)
 
-  - Users can create a workouts from inputted location data
+  - Users can create a workouts from inputted location/user data
+  - Will support Run, Cycling, and swimming workouts
+  - Users can choose from previously made routes
+
  
 ## 3. Saving Workouts(1.5 day)
 
@@ -23,14 +26,19 @@ Streve is a clone of the fitness application Strava. Strava itself is a social n
 ## 4. Workout Feed(2 days)
 
   - Display workout feed will show users workouts in chronological order
+  - Workouts will be summarized with a map image
+  - Sidebar will show user data
+
 
 ## 5. User stats(1 days)
 
   - Aggregate user workout data to find valuable statistical information (max, min, average)
+  - User data will display on sidebar and on user profile page
 
 ## 6. Creating Routes(2 days)
 
   - Users can add route to network
+  - Routes can be created through maps feature, and will display length
 
 ## 7. Production Read Me (.5 day)
 
